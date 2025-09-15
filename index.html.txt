@@ -1,0 +1,55 @@
+<!Index.html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convite Especial</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(to bottom, #007bff, #ffffff);
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      margin: 30px 0;
+      font-size: 2.5em;
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff4757;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #e84118;
+    }
+    #convite {
+      display: none;
+      margin: 20px auto;
+      max-width: 90%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>Convite Especial</h1>
+  <button onclick="mostrarConvite()">Ver Convite</button>
+  <br>
+  <img id="convite" src="3F8F0F4C-3DE6-416F-9510-D26AA1162F53.jpeg" alt="Convite Especial">
+  
+  <script>
+    function mostrarConvite() {
+      document.getElementById("convite").style.display = "block";
+    }
+  </script>
+</body>
+</html>
